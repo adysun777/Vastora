@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Vastora IX - Get in Touch</title>
+    <meta name="description" content="Contact Vastora IX for business enquiries, manufacturer partnerships, or to submit a Request for Quotation (RFQ) for engineering and waste management products.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header" class="scrolled">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-text">VASTORA</span>
+                <span class="logo-accent">IX</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="has-dropdown">
+                        <a href="products.html">Products & Services <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="products.html#engineering">Engineering Products</a></li>
+                            <li><a href="products.html#waste">Waste Management</a></li>
+                            <li><a href="products.html#services">Value-Added Services</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="markets.html">Markets</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="contact.html#rfq" class="btn btn-accent header-cta">Request Quote</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact Us</span>
+            </div>
+            <h1>Get in <span class="text-gold">Touch</span></h1>
+            <p>Ready to collaborate? Whether you're a buyer seeking products or a manufacturer looking for global market access — we're here to help.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-page-grid">
+                <!-- Contact Info -->
+                <div class="contact-info-card">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to us for business enquiries, partnership opportunities, or product quotations. Our team responds within 24 hours.</p>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><a href="mailto:contact@vastoraix.com">contact@vastoraix.com</a></span>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-globe"></i>
+                            <span><a href="https://www.vastoraix.com">www.vastoraix.com</a></span>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Global Operations</span>
+                        </div>
+                    </div>
+                    <h4 style="color: var(--white); margin-bottom: 1rem; font-size: 1rem;">Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <!-- Business Enquiry Form -->
+                    <div class="form-card" id="enquiry" style="margin-bottom: 3rem;">
+                        <h3>Business Enquiry</h3>
+                        <p>Have a project in mind or looking to source specific products? Fill in the form below.</p>
+                        <form id="enquiryForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Full Name <span class="required">*</span></label>
+                                    <input type="text" name="name" required placeholder="Your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address <span class="required">*</span></label>
+                                    <input type="email" name="email" required placeholder="your@email.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Company Name</label>
+                                    <input type="text" name="company" placeholder="Your company name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number <span class="required">*</span></label>
+                                    <input type="tel" name="phone" required placeholder="+1 234 567 890">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Subject</label>
+                                <input type="text" name="subject" placeholder="What is your enquiry about?">
+                            </div>
+                            <div class="form-group">
+                                <label>Message <span class="required">*</span></label>
+                                <textarea name="message" required placeholder="Tell us about your requirements, project details, or how we can help..."></textarea>
+                            </div>
+                            <div class="form-submit">
+                                <button type="submit" class="btn btn-accent btn-lg">Send Enquiry <i class="fas fa-paper-plane"></i></button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- RFQ Form -->
+                    <div class="form-card" id="rfq">
+                        <h3>Request for Quotation (RFQ)</h3>
+                        <p>Submit your product requirements and receive competitive quotes from our verified manufacturer network.</p>
+                        <form id="rfqForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Full Name <span class="required">*</span></label>
+                                    <input type="text" name="name" required placeholder="Your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address <span class="required">*</span></label>
+                                    <input type="email" name="email" required placeholder="your@email.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Company Name <span class="required">*</span></label>
+                                    <input type="text" name="company" required placeholder="Your company name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Country / Region <span class="required">*</span></label>
+                                    <select name="region" required>
+                                        <option value="">Select your region</option>
+                                        <optgroup label="GCC">
+                                            <option value="saudi-arabia">Saudi Arabia</option>
+                                            <option value="uae">UAE</option>
+                                            <option value="qatar">Qatar</option>
+                                            <option value="kuwait">Kuwait</option>
+                                            <option value="oman">Oman</option>
+                                            <option value="bahrain">Bahrain</option>
+                                        </optgroup>
+                                        <optgroup label="MENA">
+                                            <option value="egypt">Egypt</option>
+                                            <option value="iraq">Iraq</option>
+                                            <option value="jordan">Jordan</option>
+                                            <option value="morocco">Morocco</option>
+                                            <option value="libya">Libya</option>
+                                            <option value="algeria">Algeria</option>
+                                        </optgroup>
+                                        <optgroup label="Europe">
+                                            <option value="europe">Eastern/Southern Europe</option>
+                                            <option value="balkans">Balkans</option>
+                                        </optgroup>
+                                        <optgroup label="Latin America">
+                                            <option value="brazil">Brazil</option>
+                                            <option value="mexico">Mexico</option>
+                                            <option value="colombia">Colombia</option>
+                                            <option value="chile">Chile</option>
+                                            <option value="peru">Peru</option>
+                                        </optgroup>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Product Category <span class="required">*</span></label>
+                                    <select name="category" required>
+                                        <option value="">Select product category</option>
+                                        <optgroup label="Engineering Products">
+                                            <option value="pumps-valves">Industrial Pumps & Valves</option>
+                                            <option value="structural-steel">Structural Steel & Fabrication</option>
+                                            <option value="pipe-systems">HDPE & GRP Pipe Systems</option>
+                                            <option value="material-handling">Material Handling Equipment</option>
+                                            <option value="power-electrical">Power & Electrical Equipment</option>
+                                        </optgroup>
+                                        <optgroup label="Waste Management">
+                                            <option value="compactors">Solid Waste Compactors & Balers</option>
+                                            <option value="shredders">Industrial Shredders</option>
+                                            <option value="wastewater">Wastewater Treatment Plants</option>
+                                            <option value="recycling">Sanitation & Recycling Equipment</option>
+                                            <option value="monitoring">Environmental Monitoring Systems</option>
+                                        </optgroup>
+                                        <option value="other">Other / Multiple Categories</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Estimated Budget (USD)</label>
+                                    <select name="budget">
+                                        <option value="">Select budget range</option>
+                                        <option value="under-50k">Under $50,000</option>
+                                        <option value="50k-100k">$50,000 - $100,000</option>
+                                        <option value="100k-250k">$100,000 - $250,000</option>
+                                        <option value="250k-500k">$250,000 - $500,000</option>
+                                        <option value="over-500k">Over $500,000</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Product Specifications & Requirements <span class="required">*</span></label>
+                                <textarea name="specifications" required placeholder="Please describe the products you need, quantities, technical specifications, delivery timeline, and any other relevant details..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Incoterms</label>
+                                <select name="incoterms">
+                                    <option value="">Select preferred terms</option>
+                                    <option value="exw">EXW (Ex Works)</option>
+                                    <option value="fob">FOB (Free on Board)</option>
+                                    <option value="cif">CIF (Cost, Insurance & Freight)</option>
+                                    <option value="cfr">CFR (Cost & Freight)</option>
+                                    <option value="ddp">DDP (Delivered Duty Paid)</option>
+                                    <option value="not-sure">Not Sure / Need Advice</option>
+                                </select>
+                            </div>
+                            <div class="form-submit">
+                                <button type="submit" class="btn btn-accent btn-lg">Submit RFQ <i class="fas fa-paper-plane"></i></button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Manufacturer Partnership Form -->
+                    <div class="form-card" id="partner">
+                        <h3>Manufacturer Partnership</h3>
+                        <p>Are you a manufacturer looking to expand your reach to international markets? Let's partner together.</p>
+                        <form id="partnerForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Contact Person <span class="required">*</span></label>
+                                    <input type="text" name="name" required placeholder="Your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address <span class="required">*</span></label>
+                                    <input type="email" name="email" required placeholder="your@email.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Company / Factory Name <span class="required">*</span></label>
+                                    <input type="text" name="company" required placeholder="Manufacturer name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Country of Manufacture <span class="required">*</span></label>
+                                    <input type="text" name="country" required placeholder="e.g. India, Turkey, UAE">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Product Categories <span class="required">*</span></label>
+                                    <input type="text" name="products" required placeholder="e.g. Industrial Pumps, Pipe Systems">
+                                </div>
+                                <div class="form-group">
+                                    <label>Annual Production Capacity (USD)</label>
+                                    <select name="capacity">
+                                        <option value="">Select capacity range</option>
+                                        <option value="under-2m">Under $2M</option>
+                                        <option value="2m-5m">$2M - $5M</option>
+                                        <option value="5m-10m">$5M - $10M</option>
+                                        <option value="over-10m">Over $10M</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Certifications Held</label>
+                                <input type="text" name="certifications" placeholder="e.g. ISO 9001, CE, ASTM">
+                            </div>
+                            <div class="form-group">
+                                <label>Additional Information</label>
+                                <textarea name="info" placeholder="Tell us about your manufacturing capabilities, export experience, and what markets you're interested in..."></textarea>
+                            </div>
+                            <div class="form-submit">
+                                <button type="submit" class="btn btn-accent btn-lg">Submit Partnership Request <i class="fas fa-handshake"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">VASTORA</span>
+                        <span class="logo-accent">IX</span>
+                    </a>
+                    <p>Strategic export intermediary bridging world-class manufacturers with high-demand global markets. Engineering & Waste Management solutions across GCC, MENA, Europe, and Latin America.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="markets.html">Markets</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html#engineering">Engineering Products</a></li>
+                        <li><a href="products.html#waste">Waste Management</a></li>
+                        <li><a href="products.html#services">Value-Added Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:contact@vastoraix.com">contact@vastoraix.com</a></li>
+                        <li><i class="fas fa-globe"></i> <a href="https://www.vastoraix.com">www.vastoraix.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vastora IX. All rights reserved.</p>
+                <p><a href="#">Privacy Policy</a> &bull; <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
